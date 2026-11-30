@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (rpg/rpg-eventshop)
+module.exports = require('../../lib/adapter/e9.js').plugin("rpg/rpg-eventshop", {"command":["rpg-eventshop","eventshop","eventbuy"],"category":"rpg","desc":"Fitur rpg-eventshop eventshop","usage":".rpg-eventshop"})

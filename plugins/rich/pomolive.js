@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (rich/pomolive)
+module.exports = require('../../lib/adapter/e9.js').plugin("rich/pomolive", {"command":["pomolive"],"category":"rich","desc":"Fitur pomolive","usage":".pomolive"})

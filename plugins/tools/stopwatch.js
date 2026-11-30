@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (asisten/stopwatch)
+module.exports = require('../../lib/adapter/e9.js').plugin("asisten/stopwatch", {"command":["stopwatch"],"category":"tools","desc":"Stopwatch pribadi dengan lap: start, lap, stop, cek","usage":".stopwatch"})

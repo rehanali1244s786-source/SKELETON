@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (sticker/pack)
+module.exports = require('../../lib/adapter/e9.js').plugin("sticker/pack", {"command":["pack"],"category":"sticker","desc":"Fitur pack","usage":".pack"})

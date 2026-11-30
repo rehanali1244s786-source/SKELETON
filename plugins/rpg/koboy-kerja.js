@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (koboy/koboy-kerja)
+module.exports = require('../../lib/adapter/e9.js').plugin("koboy/koboy-kerja", {"command":["koboy-kerja"],"category":"rpg","desc":"Fitur koboy-kerja","usage":".koboy-kerja"})

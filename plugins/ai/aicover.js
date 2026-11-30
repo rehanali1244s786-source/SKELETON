@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (ai/aicover)
+module.exports = require('../../lib/adapter/e9.js').plugin("ai/aicover", {"command":["aicover","cover","covermodels","listcover","coverpatrick","covervillager","covermiku"],"category":"ai","desc":"Fitur aicover <model> [pitch]","usage":".aicover"})

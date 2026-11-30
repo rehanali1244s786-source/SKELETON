@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (audio/flanger)
+module.exports = require('../../lib/adapter/e9.js').plugin("audio/flanger", {"command":["flanger"],"category":"audio","desc":"Fitur flanger","usage":".flanger"})

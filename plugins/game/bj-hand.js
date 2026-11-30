@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (blackjack/bj-hand)
+module.exports = require('../../lib/adapter/e9.js').plugin("blackjack/bj-hand", {"command":["bj-hand"],"category":"game","desc":"Fitur bj-hand","usage":".bj-hand","group":true})

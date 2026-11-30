@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// Plugin Haimiya MD (game/rich-supermario.js) — dijalankan lewat lib/haimiya-bridge.js
+module.exports = require('../../lib/haimiya-bridge.js').bridge(require('../../lib/haimiya/plugins/game/rich-supermario.js'), { category: 'game', name: 'game-rich-supermario' })

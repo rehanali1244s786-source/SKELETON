@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (search/tiktoks)
+module.exports = require('../../lib/adapter/e9.js').plugin("search/tiktoks", {"command":["tiktoks","ttsearch","tiktoksearch"],"category":"search","desc":"Fitur tiktoks <query>","usage":".tiktoks"})

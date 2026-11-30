@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (canvas/fakedev7)
+module.exports = require('../../lib/adapter/e9.js').plugin("canvas/fakedev7", {"command":["fakedev7"],"category":"image","desc":"Fitur fakedev7","usage":".fakedev7"})

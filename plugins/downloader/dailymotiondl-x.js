@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (download/dailymotiondl)
+module.exports = require('../../lib/adapter/e9.js').plugin("download/dailymotiondl", {"command":["dailymotiondl"],"category":"downloader","desc":"Download video dari Dailymotion","usage":".dailymotiondl"})

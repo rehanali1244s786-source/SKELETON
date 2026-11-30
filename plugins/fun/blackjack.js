@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (fun/blackjack)
+module.exports = require('../../lib/adapter/e9.js').plugin("fun/blackjack", {"command":["stand","tarik"],"category":"fun","desc":"Fitur blackjack","usage":".stand"})

@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (owner/premium)
+module.exports = require('../../lib/adapter/e9.js').plugin("owner/premium", {"command":["premium"],"category":"owner","desc":"Fitur premium","usage":".premium","owner":true})

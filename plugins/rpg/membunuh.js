@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (rpg/membunuh)
+module.exports = require('../../lib/adapter/e9.js').plugin("rpg/membunuh", {"command":["membunuh"],"category":"rpg","desc":"Fitur membunuh *@tag*","usage":".membunuh","group":true})

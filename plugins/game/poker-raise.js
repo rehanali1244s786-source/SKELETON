@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (poker/poker-raise)
+module.exports = require('../../lib/adapter/e9.js').plugin("poker/poker-raise", {"command":["poker-raise"],"category":"game","desc":"Fitur poker-raise","usage":".poker-raise","group":true})

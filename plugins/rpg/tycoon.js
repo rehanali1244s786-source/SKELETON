@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (tycoon/tycoon)
+module.exports = require('../../lib/adapter/e9.js').plugin("tycoon/tycoon", {"command":["tycoon"],"category":"rpg","desc":"Menu tycoon","usage":".tycoon"})

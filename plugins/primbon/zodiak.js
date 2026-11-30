@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (primbon/zodiak)
+module.exports = require('../../lib/adapter/e9.js').plugin("primbon/zodiak", {"command":["ramalanzodiak","horoscope","zodiakprimbon"],"category":"primbon","desc":"Ramalan zodiak","usage":".ramalanzodiak"})

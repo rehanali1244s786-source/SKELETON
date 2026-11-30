@@ -1,0 +1,32 @@
+HAIMIYA MD — ENGLISH EDITION
+
+WHAT CHANGED
+  1. lib/i18n.js + lib/i18n-dict.js  -> English output layer. Every outgoing message (text, captions, footers,
+     button labels, list rows) is translated Indonesian -> English. Commands (.menu), URLs, @mentions, numbers,
+     emoji and *bold*/_italic_ markup are left untouched.
+  2. settings.js                     -> new switch: global.lang = 'en'  (set 'id' to get the original Indonesian back).
+                                        global.mess + AI system prompt are now written in English.
+  3. config.js / lib/categories.*    -> default messages, menu categories and their descriptions are in English.
+  4. bot.js                          -> installs the layer, and translates plugin descriptions (used by the menu
+                                        images) in the background after the plugins load.
+
+HOW THE TRANSLATION WORKS
+  dictionary (instant) -> database/i18n-cache.json (instant) -> online translator (Google, then Bing; needs internet).
+  Each unique sentence is translated ONCE and cached, so the bot gets faster and fully English over time.
+  First run: ~4,000 plugin descriptions are translated in the background (a few minutes, throttled).
+  If the translator is slow/offline, the original text is sent right away and the cache fills in for next time.
+  Tip: keep database/i18n-cache.json when you move/redeploy the bot so nothing is translated twice.
+
+LIMITS (not covered by the runtime layer)
+  - Text baked into images/stickers by canvas plugins, and the console/log messages, stay Indonesian.
+  - Plugins under lib/kernel/ that send through their own low-level path may bypass the layer.
+  - Machine translation can be imperfect for slang; add exact phrases to lib/i18n-dict.js to override it.
+
+RUN
+  1. Node.js >= 20.19
+  2. npm install
+  3. npm start   (or: node bot.js)
+  4. Scan the QR / enter the pairing code shown in the console.
+
+NOTE
+  Never share or screenshot .env or settings.js — they contain secret keys.

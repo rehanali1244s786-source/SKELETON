@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (cek/cekpemberani)
+module.exports = require('../../lib/adapter/e9.js').plugin("cek/cekpemberani", {"command":["cekpemberani"],"category":"cek","desc":"Fitur cekpemberani [@user]","usage":".cekpemberani"})

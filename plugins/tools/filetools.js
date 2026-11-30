@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (convert/filetools)
+module.exports = require('../../lib/adapter/e9.js').plugin("convert/filetools", {"command":["cekfile","rename","unzip","csv2json","json2csv","todoc"],"category":"tools","desc":"Fitur cekfile","usage":".cekfile"})

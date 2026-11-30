@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (panel/haimiyapanel)
+module.exports = require('../../lib/adapter/e9.js').plugin("panel/haimiyapanel", {"command":["haimiyapanel","kpanel","ramlist"],"category":"panel","desc":"Fitur haimiyapanel","usage":".haimiyapanel"})

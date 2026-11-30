@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (cek/ceksisaumur)
+module.exports = require('../../lib/adapter/e9.js').plugin("cek/ceksisaumur", {"command":["ceksisaumur","sisaumur","umur"],"category":"cek","desc":"Cek sisa umur kamu","usage":".ceksisaumur"})

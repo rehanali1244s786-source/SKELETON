@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (wuwa-wiki/wuwa-resonator)
+module.exports = require('../../lib/adapter/e9.js').plugin("wuwa-wiki/wuwa-resonator", {"command":["wuwa-resonator"],"category":"game","desc":"Fitur wuwa-resonator","usage":".wuwa-resonator"})

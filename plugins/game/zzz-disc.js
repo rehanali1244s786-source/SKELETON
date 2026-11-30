@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (zenless/zzz-disc)
+module.exports = require('../../lib/adapter/e9.js').plugin("zenless/zzz-disc", {"command":["zzz-disc"],"category":"game","desc":"Fitur zzz-disc","usage":".zzz-disc"})

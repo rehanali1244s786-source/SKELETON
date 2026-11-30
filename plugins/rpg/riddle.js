@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (rpg/riddle)
+module.exports = require('../../lib/adapter/e9.js').plugin("rpg/riddle", {"command":["riddle"],"category":"rpg","desc":"Fitur riddle","usage":".riddle"})

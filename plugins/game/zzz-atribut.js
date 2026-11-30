@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (zenless/zzz-atribut)
+module.exports = require('../../lib/adapter/e9.js').plugin("zenless/zzz-atribut", {"command":["zzz-atribut"],"category":"game","desc":"Fitur zzz-atribut","usage":".zzz-atribut"})

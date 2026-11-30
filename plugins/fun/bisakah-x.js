@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (fun/bisakah)
+module.exports = require('../../lib/adapter/e9.js').plugin("fun/bisakah", {"command":["bisakah"],"category":"fun","desc":"Fitur bisakah <pertanyaan>","usage":".bisakah"})

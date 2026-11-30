@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (sewa-bot/accsewa)
+module.exports = require('../../lib/adapter/e9.js').plugin("sewa-bot/accsewa", {"command":["accsewa"],"category":"owner","desc":"Fitur accsewa","usage":".accsewa","owner":true})

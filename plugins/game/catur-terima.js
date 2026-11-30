@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (catur/catur-terima)
+module.exports = require('../../lib/adapter/e9.js').plugin("catur/catur-terima", {"command":["catur-terima"],"category":"game","desc":"Fitur catur-terima","usage":".catur-terima"})

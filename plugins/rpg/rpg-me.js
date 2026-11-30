@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (rpg/rpg-me)
+module.exports = require('../../lib/adapter/e9.js').plugin("rpg/rpg-me", {"command":["rpg-me"],"category":"rpg","desc":"Fitur rpg-me","usage":".rpg-me","group":true})

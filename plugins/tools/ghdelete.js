@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (github/ghdelete)
+module.exports = require('../../lib/adapter/e9.js').plugin("github/ghdelete", {"command":["ghdelete"],"category":"tools","desc":"Fitur ghdelete <nama-repo> ya","usage":".ghdelete"})

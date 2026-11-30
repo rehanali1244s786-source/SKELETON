@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (cek/cekpelit)
+module.exports = require('../../lib/adapter/e9.js').plugin("cek/cekpelit", {"command":["cekpelit"],"category":"cek","desc":"Fitur cekpelit [@user]","usage":".cekpelit"})

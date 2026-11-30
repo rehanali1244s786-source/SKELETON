@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (genshin/gens-wildlife)
+module.exports = require('../../lib/adapter/e9.js').plugin("genshin/gens-wildlife", {"command":["gens-wildlife"],"category":"game","desc":"Fitur gens-wildlife","usage":".gens-wildlife"})

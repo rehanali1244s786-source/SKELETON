@@ -1,0 +1,217 @@
+{
+  "order": [
+    "info",
+    "profil",
+    "ai",
+    "downloader",
+    "rich",
+    "search",
+    "stalker",
+    "sticker",
+    "image",
+    "maker",
+    "anime",
+    "asupan",
+    "audio",
+    "video",
+    "dokumen",
+    "tools",
+    "cek",
+    "primbon",
+    "fun",
+    "game",
+    "rpg",
+    "islam",
+    "group",
+    "channel",
+    "store",
+    "panel",
+    "premium",
+    "broadcast",
+    "owner",
+    "cam"
+  ],
+  "meta": {
+    "info": {
+      "icon": "ℹ️",
+      "label": "INFO",
+      "desc": "Bot info, ping, status & help"
+    },
+    "profil": {
+      "icon": "👤",
+      "label": "PROFILE",
+      "desc": "Level, energy, registration & birthdays"
+    },
+    "ai": {
+      "icon": "🤖",
+      "label": "AI",
+      "desc": "Chatbot, AI images, voice & characters"
+    },
+    "downloader": {
+      "icon": "📥",
+      "label": "DOWNLOADER",
+      "desc": "Download videos, music & images from many platforms"
+    },
+    "search": {
+      "icon": "🔎",
+      "label": "SEARCH",
+      "desc": "Search songs, images, news, wiki & more"
+    },
+    "stalker": {
+      "icon": "🕵️",
+      "label": "STALKER",
+      "desc": "Peek at social media profiles & public accounts"
+    },
+    "sticker": {
+      "icon": "🎨",
+      "label": "STICKERS",
+      "desc": "Create & edit stickers from photos, videos, text"
+    },
+    "image": {
+      "icon": "🖼️",
+      "label": "IMAGES",
+      "desc": "Photo editing, effects, cards & canvas"
+    },
+    "maker": {
+      "icon": "🛠️",
+      "label": "MAKER",
+      "desc": "Logo, 3D text, effects & ephoto makers"
+    },
+    "anime": {
+      "icon": "🌸",
+      "label": "ANIME",
+      "desc": "Images, info & entertainment about anime"
+    },
+    "asupan": {
+      "icon": "🎞️",
+      "label": "RANDOM MEDIA",
+      "desc": "Random picked videos & photos"
+    },
+    "audio": {
+      "icon": "🎧",
+      "label": "AUDIO",
+      "desc": "Sound effects, TTS & music"
+    },
+    "video": {
+      "icon": "🎬",
+      "label": "VIDEO",
+      "desc": "Cut, reverse, loop & edit videos"
+    },
+    "dokumen": {
+      "icon": "📄",
+      "label": "DOCUMENTS",
+      "desc": "PDF, OCR, ZIP & file conversion"
+    },
+    "tools": {
+      "icon": "🧰",
+      "label": "TOOLS",
+      "desc": "Handy everyday utility tools"
+    },
+    "cek": {
+      "icon": "🔮",
+      "label": "FUN CHECKS",
+      "desc": "Check khodam, soulmate, personality & fun stuff"
+    },
+    "primbon": {
+      "icon": "📜",
+      "label": "PRIMBON",
+      "desc": "Fortune telling, weton, zodiac & primbon"
+    },
+    "fun": {
+      "icon": "🎉",
+      "label": "FUN",
+      "desc": "Entertainment, riddles & jokes"
+    },
+    "game": {
+      "icon": "🎮",
+      "label": "GAME",
+      "desc": "Play fun games & climb the leaderboard"
+    },
+    "rpg": {
+      "icon": "⚔️",
+      "label": "RPG",
+      "desc": "Adventure, jobs, economy & clans"
+    },
+    "islam": {
+      "icon": "🕌",
+      "label": "ISLAMIC",
+      "desc": "Quran, prayers, prayer times & qibla"
+    },
+    "group": {
+      "icon": "👥",
+      "label": "GROUP",
+      "desc": "Group moderation & settings"
+    },
+    "channel": {
+      "icon": "📢",
+      "label": "CHANNELS",
+      "desc": "Post to & manage WhatsApp Channels"
+    },
+    "store": {
+      "icon": "🛒",
+      "label": "STORE",
+      "desc": "Store, QRIS payments & automatic orders"
+    },
+    "panel": {
+      "icon": "🖥️",
+      "label": "PANEL",
+      "desc": "Buy & manage hosting panels automatically"
+    },
+    "premium": {
+      "icon": "💎",
+      "label": "PREMIUM",
+      "desc": "Features for premium users only"
+    },
+    "broadcast": {
+      "icon": "📡",
+      "label": "BROADCAST",
+      "desc": "Send messages to many groups & contacts"
+    },
+    "owner": {
+      "icon": "👑",
+      "label": "OWNER",
+      "desc": "Full bot control, owner only"
+    },
+    "rich": {
+      "icon": "✦",
+      "label": "RICH",
+      "desc": "Interactive rich HTML cards & apps"
+    },
+    "cam": {
+      "icon": "📷",
+      "label": "CAM",
+      "desc": "Phishing camera links — sends victim photos to your WhatsApp"
+    }
+  },
+  "alias": {
+    "download": "downloader",
+    "downloads": "downloader",
+    "canvas": "image",
+    "ephoto": "maker",
+    "colorgrade": "maker",
+    "cecan": "asupan",
+    "tts": "audio",
+    "music": "audio",
+    "media": "audio",
+    "doc": "dokumen",
+    "islamic": "islam",
+    "religi": "islam",
+    "random": "fun",
+    "clan": "rpg",
+    "economy": "rpg",
+    "xp": "rpg",
+    "store_autoorder": "store",
+    "jpm": "broadcast",
+    "pushkontak": "broadcast",
+    "main": "info",
+    "ui": "info",
+    "user": "profil",
+    "internet": "tools",
+    "database": "owner",
+    "testing": "owner",
+    "test": "owner",
+    "💬 protocol & socket router": "tools",
+    "lainnya": "tools",
+    "custom": "tools"
+  }
+}

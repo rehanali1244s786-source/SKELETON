@@ -1,0 +1,3 @@
+// cr: haimiya md saca
+// fitur tambahan Haimiya MD (genshin/gens-enemy)
+module.exports = require('../../lib/adapter/e9.js').plugin("genshin/gens-enemy", {"command":["gens-enemy"],"category":"game","desc":"Fitur gens-enemy","usage":".gens-enemy"})
